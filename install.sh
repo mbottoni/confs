@@ -314,7 +314,10 @@ module_yabai() {
     return 0
 }
 
-module_claude() { install_path claude/settings.json "$HOME/.claude/settings.json"; }
+module_claude() {
+    install_path claude/settings.json "$HOME/.claude/settings.json"
+    install_path claude/CLAUDE.md "$HOME/.claude/CLAUDE.md"
+}
 
 module_opencode() { install_path opencode/opencode.json "$XDG/opencode/opencode.json"; }
 
