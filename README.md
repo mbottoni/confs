@@ -122,7 +122,14 @@ Not tracked: `~/.cursor/` (extensions, plans, projects, chat state, `argv.json`)
 
 ```
 claude/settings.json      -> ~/.claude/settings.json
+claude/CLAUDE.md          -> ~/.claude/CLAUDE.md
 ```
+
+`CLAUDE.md` holds the global instructions loaded in every project: coding
+guidelines adapted from
+[andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
+(Part A), and the Kaggle competition playbook written after the Biohub and
+CASMI post-mortems (Part B).
 
 Plugins and marketplaces are declared inside `settings.json`
 (`enabledPlugins` / `extraKnownMarketplaces`), so Claude Code reinstalls them
